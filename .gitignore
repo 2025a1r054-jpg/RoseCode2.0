@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Next.js & TypeScript build outputs
+.next/
+out/
+next-env.d.ts
+tsconfig.tsbuildinfo
+npm-debug.log*
+.vercel/
+
+# Environment variables & secrets (keep example templates tracked)
+.env
+.env.local
+.env.*.local
+!.env.example
+!.env.local.example
+
+# OS files
+.DS_Store
+Thumbs.db

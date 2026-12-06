@@ -1,0 +1,2865 @@
+{
+  "_metadata": {
+    "version": "2.0.0",
+    "description": "Rosécode curated skincare and haircare catalog with verified Indian retail brands, INCI ingredients, official links, and transparent INR pricing status.",
+    "currency": "INR",
+    "last_updated": "2026-12-06",
+    "total_products": 53
+  },
+  "products": [
+    {
+      "id": "minimalist_salicylic_cleanser",
+      "domain": "skin",
+      "product_name": "Salicylic Acid + LHA 2% Cleanser",
+      "brand": "Minimalist",
+      "category": "Cleanser (Rinse-off)",
+      "price_inr": 299,
+      "price_status": "verified",
+      "pack_size": "100 ml",
+      "official_url": "https://beminimalist.co/products/salicylic-acid-lha-2-cleanser",
+      "source_url": "https://beminimalist.co/products/salicylic-acid-lha-2-cleanser",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [
+          "oily",
+          "combination",
+          "normal"
+        ],
+        "hair_patterns": [],
+        "scalp_types": []
+      },
+      "concerns_addressed": [
+        "blemishes",
+        "clogged_pores",
+        "oiliness",
+        "rough_texture"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Glycerin",
+        "Cocamidopropyl Betaine",
+        "Propanediol",
+        "Salicylic Acid",
+        "Capryloyl Salicylic Acid",
+        "Panthenol",
+        "Allantoin",
+        "Zinc PCA",
+        "Coco-Glucoside",
+        "Phenoxyethanol",
+        "Citric Acid"
+      ],
+      "key_highlights": [
+        "Salicylic Acid",
+        "Capryloyl Salicylic Acid (LHA)",
+        "Zinc PCA",
+        "Panthenol"
+      ],
+      "cautions": [
+        "Contains 2% Salicylic Acid (BHA) and LHA; frequent twice-daily use may feel drying on already dry or compromised sensitive skin.",
+        "Sulfate-free and fragrance-free rinse-off cleanser."
+      ],
+      "educational_summary": "A targeted BHA + LHA rinse-off cleanser formulated with Zinc PCA and Panthenol to help decongest excess sebum and pores.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0410/9608/5665/files/SalicylicCleanserNew.jpg?v=1756796206"
+    },
+    {
+      "id": "cetaphil_gentle_skin_cleanser",
+      "domain": "skin",
+      "product_name": "Gentle Skin Cleanser",
+      "brand": "Cetaphil",
+      "category": "Cleanser (Rinse-off)",
+      "price_inr": 399,
+      "price_status": "indicative",
+      "pack_size": "125 ml",
+      "official_url": "https://www.cetaphil.in/",
+      "source_url": "https://www.cetaphil.in/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [
+          "dry",
+          "sensitive",
+          "normal",
+          "combination"
+        ],
+        "hair_patterns": [],
+        "scalp_types": []
+      },
+      "concerns_addressed": [
+        "dryness",
+        "redness_sensitivity",
+        "barrier_support",
+        "dehydration"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Glycerin",
+        "Cetearyl Alcohol",
+        "Panthenol",
+        "Niacinamide",
+        "Pantolactone",
+        "Xanthan Gum",
+        "Sodium Cocoyl Isethionate",
+        "Sodium Benzoate",
+        "Citric Acid"
+      ],
+      "key_highlights": [
+        "Glycerin",
+        "Niacinamide",
+        "Panthenol",
+        "Cetearyl Alcohol"
+      ],
+      "cautions": [
+        "Mild non-foaming lotion cleanser; contains Cetearyl Alcohol (fatty alcohol, non-drying).",
+        "Indicative INR MRP for 125 ml pack; retail pricing varies by pack volume."
+      ],
+      "educational_summary": "A low-lather, fragrance-free syndet cleanser enriched with Glycerin, Panthenol, and Niacinamide for dry and reactive skin."
+    },
+    {
+      "id": "simple_refreshing_facial_wash",
+      "domain": "skin",
+      "product_name": "Kind To Skin Refreshing Facial Wash",
+      "brand": "Simple",
+      "category": "Cleanser (Rinse-off)",
+      "price_inr": 385,
+      "price_status": "indicative",
+      "pack_size": "150 ml",
+      "official_url": "https://www.simpleskincare.in/",
+      "source_url": "https://www.simpleskincare.in/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [
+          "sensitive",
+          "normal",
+          "combination",
+          "oily"
+        ],
+        "hair_patterns": [],
+        "scalp_types": []
+      },
+      "concerns_addressed": [
+        "redness_sensitivity",
+        "dehydration",
+        "barrier_support"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Cocamidopropyl Betaine",
+        "Propylene Glycol",
+        "Glycerin",
+        "Panthenol",
+        "Tocopheryl Acetate"
+      ],
+      "key_highlights": [
+        "Cocamidopropyl Betaine",
+        "Panthenol",
+        "Glycerin",
+        "Tocopheryl Acetate"
+      ],
+      "cautions": [
+        "Formulated without artificial perfume or soap; rinse thoroughly if mild foaming gel feels tight on very dry skin.",
+        "Indicative INR price based on typical 150 ml retail range (₹325–₹450)."
+      ],
+      "educational_summary": "A fragrance-free, soap-free gel wash pairing Cocamidopropyl Betaine with Panthenol and Vitamin E acetate.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0560/7017/6931/files/27714_S1-8901030944901.jpg?v=1696912217"
+    },
+    {
+      "id": "minimalist_aquaporin_cleanser",
+      "domain": "skin",
+      "product_name": "Aquaporin Booster 5% Cleanser",
+      "brand": "Minimalist",
+      "category": "Cleanser (Rinse-off)",
+      "price_inr": 299,
+      "price_status": "verified",
+      "pack_size": "100 ml",
+      "official_url": "https://beminimalist.co/",
+      "source_url": "https://beminimalist.co/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [
+          "dry",
+          "normal",
+          "sensitive",
+          "combination"
+        ],
+        "hair_patterns": [],
+        "scalp_types": []
+      },
+      "concerns_addressed": [
+        "dehydration",
+        "dryness",
+        "barrier_support",
+        "redness_sensitivity"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Glycerin",
+        "Glyceryl Glucoside",
+        "Cocamidopropyl Betaine",
+        "Coco-Glucoside",
+        "Panthenol",
+        "Betaine",
+        "Sodium PCA",
+        "Hydrolyzed Wheat Protein",
+        "Sodium Hyaluronate",
+        "Allantoin",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Lactic Acid"
+      ],
+      "key_highlights": [
+        "Glyceryl Glucoside",
+        "Glycerin",
+        "Panthenol",
+        "Sodium Hyaluronate"
+      ],
+      "cautions": [
+        "pH 5.5 sulfate-free and fragrance-free cleanser; contains Hydrolyzed Wheat Protein."
+      ],
+      "educational_summary": "A gentle sulfate-free, fragrance-free hydrating cleanser built around Glyceryl Glucoside, Glycerin, Panthenol, and Oat extract.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0410/9608/5665/files/AquaporinNew.png?v=1721398128"
+    },
+    {
+      "id": "minimalist_oat_b12_gentle_cleanser",
+      "domain": "skin",
+      "product_name": "B12 + Oat Extract 6.5% Gentle Cleanser",
+      "brand": "Minimalist",
+      "category": "Cleanser (Rinse-off)",
+      "price_inr": 299,
+      "price_status": "verified",
+      "pack_size": "120 ml",
+      "official_url": "https://beminimalist.co/",
+      "source_url": "https://beminimalist.co/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [
+          "sensitive",
+          "dry",
+          "normal",
+          "combination",
+          "oily"
+        ],
+        "hair_patterns": [],
+        "scalp_types": []
+      },
+      "concerns_addressed": [
+        "barrier_support",
+        "redness_sensitivity",
+        "dehydration",
+        "dryness"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Glycerin",
+        "Cetyl Alcohol",
+        "Stearyl Alcohol",
+        "Coco-Glucoside",
+        "Panthenol",
+        "Sodium Hyaluronate",
+        "Bisabolol",
+        "Lactic Acid",
+        "Citric Acid",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Sodium Cocoyl Isethionate"
+      ],
+      "key_highlights": [
+        "Oat Kernel Extract",
+        "Vitamin B12",
+        "Panthenol",
+        "Bisabolol"
+      ],
+      "cautions": [
+        "Low-foam barrier-friendly cream-gel cleanser formulated without fragrance or sulfates; those preferring intense foaming wash for heavy oil may prefer a stronger surfactant."
+      ],
+      "educational_summary": "A soothing, fragrance-free syndet cleanser combining Oat extract, Vitamin B12, Panthenol, and Bisabolol for reactive skin barriers.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0410/9608/5665/files/B12_Oat_Extract_6.5.jpg?v=1783083799"
+    },
+    {
+      "id": "cerave_foaming_cleanser_88ml",
+      "domain": "skin",
+      "product_name": "Foaming Cleanser (Normal to Oily Skin)",
+      "brand": "CeraVe",
+      "category": "Cleanser (Rinse-off)",
+      "price_inr": 499,
+      "price_status": "indicative",
+      "pack_size": "88 ml",
+      "official_url": "https://www.cerave.in/",
+      "source_url": "https://www.cerave.in/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [
+          "oily",
+          "normal",
+          "combination"
+        ],
+        "hair_patterns": [],
+        "scalp_types": []
+      },
+      "concerns_addressed": [
+        "oiliness",
+        "barrier_support",
+        "clogged_pores",
+        "dehydration"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Glycerin",
+        "Sodium Lauroyl Sarcosinate",
+        "Propanediol",
+        "Niacinamide",
+        "Ceramide NP",
+        "Ceramide AP",
+        "Ceramide EOP",
+        "Carbomer",
+        "Sodium Hyaluronate",
+        "Cholesterol",
+        "Phenoxyethanol",
+        "Disodium EDTA",
+        "Citric Acid",
+        "Phytosphingosine",
+        "Xanthan Gum",
+        "Ethylhexylglycerin"
+      ],
+      "key_highlights": [
+        "Ceramide NP, AP & EOP",
+        "Niacinamide",
+        "Sodium Hyaluronate",
+        "Cholesterol"
+      ],
+      "cautions": [
+        "Fragrance-free foaming gel cleanser formulated for normal to oily skin; over-washing can still dry out balanced areas.",
+        "Indicative INR price for 88 ml size (~₹470–₹550 across Indian pharmacies)."
+      ],
+      "educational_summary": "A fragrance-free foaming gel wash pairing mild amino-acid surfactants with Niacinamide, Hyaluronic Acid, and 3 essential ceramides."
+    },
+    {
+      "id": "cetaphil_oily_skin_cleanser",
+      "domain": "skin",
+      "product_name": "Oily Skin Cleanser",
+      "brand": "Cetaphil",
+      "category": "Cleanser (Rinse-off)",
+      "price_inr": 469,
+      "price_status": "indicative",
+      "pack_size": "125 ml",
+      "official_url": "https://www.cetaphil.in/",
+      "source_url": "https://www.cetaphil.in/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [
+          "oily",
+          "combination"
+        ],
+        "hair_patterns": [],
+        "scalp_types": []
+      },
+      "concerns_addressed": [
+        "oiliness",
+        "clogged_pores",
+        "blemishes",
+        "barrier_support"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Glycerin",
+        "Cocamidopropyl Betaine",
+        "Panthenol",
+        "Niacinamide",
+        "Acrylates/C10-30 Alkyl Acrylate Crosspolymer",
+        "Sodium Benzoate",
+        "Citric Acid",
+        "Fragrance",
+        "Linalool",
+        "Citronellol"
+      ],
+      "key_highlights": [
+        "Niacinamide",
+        "Panthenol",
+        "Glycerin",
+        "Cocamidopropyl Betaine"
+      ],
+      "cautions": [
+        "Contains Parfum/Fragrance (including Linalool and Citronellol); excluded automatically if avoiding Fragrance.",
+        "Indicative INR price for 125 ml bottle (~₹440–₹499)."
+      ],
+      "educational_summary": "A gentle foaming cleanser tailored for oily and combination skin using mild surfactants alongside Niacinamide and Panthenol."
+    },
+    {
+      "id": "minimalist_pha_3_toner",
+      "domain": "skin",
+      "product_name": "PHA 3% Alcohol-Free Face Toner",
+      "brand": "Minimalist",
+      "category": "Hydrating Toner / Essence",
+      "price_inr": 399,
+      "price_status": "verified",
+      "pack_size": "150 ml",
+      "official_url": "https://beminimalist.co/",
+      "source_url": "https://beminimalist.co/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [
+          "sensitive",
+          "dry",
+          "normal",
+          "combination",
+          "oily"
+        ],
+        "hair_patterns": [],
+        "scalp_types": []
+      },
+      "concerns_addressed": [
+        "dehydration",
+        "rough_texture",
+        "clogged_pores",
+        "redness_sensitivity",
+        "uneven_tone"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Gluconolactone",
+        "Niacinamide",
+        "Inulin",
+        "Sodium Hyaluronate",
+        "Panthenol",
+        "Allantoin",
+        "Arginine"
+      ],
+      "key_highlights": [
+        "Gluconolactone (PHA 3%)",
+        "Niacinamide",
+        "Sodium Hyaluronate",
+        "Panthenol"
+      ],
+      "cautions": [
+        "Contains 3% Gluconolactone (gentle polyhydroxy acid); avoid layering simultaneously with strong AHAs/BHAs if skin is easily irritated."
+      ],
+      "educational_summary": "Alcohol-free gentle exfoliating and hydrating toner combining 3% Gluconolactone (PHA) with Niacinamide and humectants.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0410/9608/5665/files/PHANew.jpg?v=1721379191"
+    },
+    {
+      "id": "simple_soothing_facial_toner",
+      "domain": "skin",
+      "product_name": "Kind to Skin Soothing Facial Toner",
+      "brand": "Simple",
+      "category": "Hydrating Toner / Essence",
+      "price_inr": 460,
+      "price_status": "verified",
+      "pack_size": "200 ml",
+      "official_url": "https://www.simpleskincare.in/",
+      "source_url": "https://www.simpleskincare.in/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [
+          "sensitive",
+          "normal",
+          "combination",
+          "oily",
+          "dry"
+        ],
+        "hair_patterns": [],
+        "scalp_types": []
+      },
+      "concerns_addressed": [
+        "redness_sensitivity",
+        "dehydration",
+        "barrier_support",
+        "oiliness",
+        "clogged_pores"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Allantoin",
+        "Niacinamide",
+        "Glycerin",
+        "Panthenol",
+        "Sodium PCA",
+        "Disodium EDTA",
+        "Propylene Glycol",
+        "Phenoxyethanol"
+      ],
+      "key_highlights": [
+        "Witch Hazel Leaf Water",
+        "Niacinamide",
+        "Panthenol",
+        "Allantoin"
+      ],
+      "cautions": [
+        "Alcohol-free and artificial perfume-free; contains Witch Hazel water which may feel mildly astringent on ultra-dry skin."
+      ],
+      "educational_summary": "A fragrance-free, alcohol-free soothing toner featuring Witch Hazel water, Niacinamide, Panthenol, Allantoin, and Sodium PCA.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0560/7017/6931/files/00toner70a.jpg?v=1769515915"
+    },
+    {
+      "id": "plum_green_tea_toner",
+      "domain": "skin",
+      "product_name": "Green Tea Alcohol-Free Toner",
+      "brand": "Plum",
+      "category": "Hydrating Toner / Essence",
+      "price_inr": 390,
+      "price_status": "indicative",
+      "pack_size": "200 ml",
+      "official_url": "https://plumgoodness.com/",
+      "source_url": "https://plumgoodness.com/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [
+          "oily",
+          "combination"
+        ],
+        "hair_patterns": [],
+        "scalp_types": []
+      },
+      "concerns_addressed": [
+        "oiliness",
+        "blemishes",
+        "clogged_pores",
+        "rough_texture"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Camellia Sinensis Leaf Extract",
+        "Glycolic Acid",
+        "Glycerin",
+        "PEG-40 Hydrogenated Castor Oil",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Fragrance"
+      ],
+      "key_highlights": [
+        "Green Tea Leaf Extract",
+        "Glycolic Acid",
+        "Glycerin"
+      ],
+      "cautions": [
+        "Contains Fragrance and Glycolic Acid; sensitive or fragrance-avoidant users should verify tolerance."
+      ],
+      "educational_summary": "An astringent-free toner pairing Green Tea extract and mild Glycolic Acid for oily, blemish-prone skin.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0390/2985/files/GT-toner-80-ml_1x1_a02b33d3-5f68-4bbe-921d-4e67aef208d1.jpg?v=1782904054"
+    },
+    {
+      "id": "minimalist_glycolic_8_toner",
+      "domain": "skin",
+      "product_name": "Glycolic Acid 8% Exfoliating Liquid",
+      "brand": "Minimalist",
+      "category": "Exfoliant / Acid Peel",
+      "price_inr": 499,
+      "price_status": "verified",
+      "pack_size": "150 ml",
+      "official_url": "https://beminimalist.co/",
+      "source_url": "https://beminimalist.co/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [
+          "normal",
+          "oily",
+          "combination"
+        ],
+        "hair_patterns": [],
+        "scalp_types": []
+      },
+      "concerns_addressed": [
+        "rough_texture",
+        "uneven_tone",
+        "dark_spots",
+        "clogged_pores"
+      ],
+      "relevant_ingredients": [
+        "Glycolic Acid",
+        "Propanediol",
+        "Sodium Hyaluronate",
+        "Triethanolamine",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin"
+      ],
+      "key_highlights": [
+        "Glycolic Acid (8%)",
+        "Sodium Hyaluronate"
+      ],
+      "cautions": [
+        "8% free Glycolic Acid (AHA) is potent and may sting sensitive or compromised skin; start 1–2 nights weekly and pair with daytime sunscreen."
+      ],
+      "educational_summary": "A targeted 8% Glycolic Acid resurfacing toner formulated to accelerate surface desquamation and smooth uneven texture.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0410/9608/5665/files/GlycolicNew.png?v=1721398128"
+    },
+    {
+      "id": "minimalist_niacinamide_10_serum",
+      "domain": "skin",
+      "product_name": "10% Niacinamide Face Serum",
+      "brand": "Minimalist",
+      "category": "Targeted Serum / Ampoule",
+      "price_inr": 599,
+      "price_status": "verified",
+      "pack_size": "30 ml",
+      "official_url": "https://beminimalist.co/products/niacinamide-10",
+      "source_url": "https://beminimalist.co/products/niacinamide-10",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [
+          "oily",
+          "combination",
+          "normal",
+          "sensitive"
+        ],
+        "hair_patterns": [],
+        "scalp_types": []
+      },
+      "concerns_addressed": [
+        "oiliness",
+        "blemishes",
+        "clogged_pores",
+        "uneven_tone",
+        "dark_spots",
+        "barrier_support"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Niacinamide",
+        "Glycerin",
+        "Butylene Glycol",
+        "Propanediol",
+        "Zinc PCA",
+        "Allantoin",
+        "Sodium Hyaluronate",
+        "Hydroxyethylcellulose",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin"
+      ],
+      "key_highlights": [
+        "Niacinamide (10%)",
+        "Zinc PCA",
+        "Sodium Hyaluronate",
+        "Allantoin"
+      ],
+      "cautions": [
+        "10% Niacinamide is higher than standard 2–5% clinical benchmarks; ultra-sensitive users should patch test before daily application."
+      ],
+      "educational_summary": "A fragrance-free water-based serum combining 10% Niacinamide with Zinc PCA and humectants for oil balance and barrier support.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0410/9608/5665/files/Nia10New.png?v=1721398127"
+    },
+    {
+      "id": "minimalist_niacinamide_5_serum",
+      "domain": "skin",
+      "product_name": "Niacinamide 5% + Hyaluronic Acid 1% Face Serum",
+      "brand": "Minimalist",
+      "category": "Targeted Serum / Ampoule",
+      "price_inr": 599,
+      "price_status": "verified",
+      "pack_size": "30 ml",
+      "official_url": "https://beminimalist.co/",
+      "source_url": "https://beminimalist.co/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [
+          "dry",
+          "sensitive",
+          "combination",
+          "oily",
+          "normal"
+        ],
+        "hair_patterns": [],
+        "scalp_types": []
+      },
+      "concerns_addressed": [
+        "barrier_support",
+        "redness_sensitivity",
+        "dehydration",
+        "oiliness",
+        "blemishes",
+        "uneven_tone"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Niacinamide",
+        "Sodium Hyaluronate",
+        "Glycerin",
+        "Bifida Ferment Lysate",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin"
+      ],
+      "key_highlights": [
+        "Niacinamide (5%)",
+        "Hyaluronic Acid (1%)",
+        "Bifida Ferment Lysate",
+        "Oat Extract"
+      ],
+      "cautions": [
+        "Fragrance-free, silicone-free 5% Niacinamide strength tailored to clinical barrier-repair tolerance; patch test on active broken skin."
+      ],
+      "educational_summary": "A gentle 5% Niacinamide serum boosted with 1% Hyaluronic Acid, Bifida Ferment Lysate, and Oat extract for barrier resilience and balanced sebum.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0410/9608/5665/products/Niacinamide5_1200-1-min.png?v=1646458955"
+    },
+    {
+      "id": "minimalist_salicylic_2_serum",
+      "domain": "skin",
+      "product_name": "Salicylic Acid 2% Face Serum",
+      "brand": "Minimalist",
+      "category": "Targeted Serum / Ampoule",
+      "price_inr": 549,
+      "price_status": "verified",
+      "pack_size": "30 ml",
+      "official_url": "https://beminimalist.co/",
+      "source_url": "https://beminimalist.co/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [
+          "oily",
+          "combination",
+          "normal"
+        ],
+        "hair_patterns": [],
+        "scalp_types": []
+      },
+      "concerns_addressed": [
+        "blemishes",
+        "clogged_pores",
+        "oiliness",
+        "rough_texture"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Propylene Glycol",
+        "Glycolic Acid",
+        "Salicylic Acid",
+        "Glycerin",
+        "Sodium Hydroxide",
+        "Sodium Hyaluronate",
+        "Polysorbate 20",
+        "Hydroxyethylcellulose",
+        "Phenoxyethanol",
+        "Lactic Acid",
+        "Ethylhexylglycerin"
+      ],
+      "key_highlights": [
+        "Salicylic Acid (2% BHA)",
+        "EGCG",
+        "Sodium Hyaluronate"
+      ],
+      "cautions": [
+        "Leave-on 2% BHA serum with trace AHA; avoid over-exfoliating or pairing with other strong acids on irritated skin."
+      ],
+      "educational_summary": "A fragrance-free leave-on 2% Salicylic Acid serum designed to unclog pores and manage excess oil and blackheads.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0410/9608/5665/products/SalicylicAcid2_1200-1-min.png?v=1646458899"
+    },
+    {
+      "id": "minimalist_hyaluronic_pga_2_serum",
+      "domain": "skin",
+      "product_name": "Hyaluronic + PGA 2% Face Serum",
+      "brand": "Minimalist",
+      "category": "Targeted Serum / Ampoule",
+      "price_inr": 599,
+      "price_status": "verified",
+      "pack_size": "30 ml",
+      "official_url": "https://beminimalist.co/",
+      "source_url": "https://beminimalist.co/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [
+          "dry",
+          "normal",
+          "combination",
+          "oily",
+          "sensitive"
+        ],
+        "hair_patterns": [],
+        "scalp_types": []
+      },
+      "concerns_addressed": [
+        "dehydration",
+        "dryness",
+        "barrier_support"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Glyceryl Glucoside",
+        "Butylene Glycol",
+        "Glycerin",
+        "Trehalose",
+        "Sodium Hyaluronate",
+        "Betaine",
+        "Panthenol",
+        "Phenoxyethanol",
+        "Chlorphenesin",
+        "Ethylhexylglycerin"
+      ],
+      "key_highlights": [
+        "Multi-Molecular Hyaluronic Acid",
+        "Polyglutamic Acid (PGA)",
+        "Panthenol",
+        "Betaine"
+      ],
+      "cautions": [
+        "Fragrance-free water-binding serum; follow with a moisturiser in low-humidity climates to seal hydration."
+      ],
+      "educational_summary": "A multi-humectant serum combining Hyaluronic Acid crosspolymers, Polyglutamic Acid, Panthenol, and Betaine for lightweight water retention.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0410/9608/5665/products/HAPGA2_1200-1-min.png?v=1646395962"
+    },
+    {
+      "id": "minimalist_alpha_arbutin_2_serum",
+      "domain": "skin",
+      "product_name": "Alpha Arbutin 2% Face Serum",
+      "brand": "Minimalist",
+      "category": "Targeted Serum / Ampoule",
+      "price_inr": 545,
+      "price_status": "verified",
+      "pack_size": "30 ml",
+      "official_url": "https://beminimalist.co/",
+      "source_url": "https://beminimalist.co/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [
+          "normal",
+          "oily",
+          "dry",
+          "combination"
+        ],
+        "hair_patterns": [],
+        "scalp_types": []
+      },
+      "concerns_addressed": [
+        "dark_spots",
+        "uneven_tone"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Alpha-Arbutin",
+        "Lactic Acid",
+        "Ferulic Acid",
+        "Sodium Hyaluronate",
+        "Hydroxyethylcellulose",
+        "Triethanolamine",
+        "Xanthan Gum",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin"
+      ],
+      "key_highlights": [
+        "Alpha Arbutin (2%)",
+        "Ferulic Acid",
+        "Sodium Hyaluronate"
+      ],
+      "cautions": [
+        "Fragrance-free brightening serum; pair with daily broad-spectrum sunscreen when targeting dark spots."
+      ],
+      "educational_summary": "A targeted 2% Alpha Arbutin and Ferulic Acid serum designed to visibly address uneven tone and post-blemish marks.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0410/9608/5665/files/AlphaArNew.png?v=1721397838"
+    },
+    {
+      "id": "minimalist_vitamin_c_10_serum",
+      "domain": "skin",
+      "product_name": "Vitamin C 10% Face Serum",
+      "brand": "Minimalist",
+      "category": "Targeted Serum / Ampoule",
+      "price_inr": 699,
+      "price_status": "indicative",
+      "pack_size": "30 ml",
+      "official_url": "https://beminimalist.co/",
+      "source_url": "https://beminimalist.co/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [
+          "normal",
+          "dry",
+          "combination",
+          "oily",
+          "sensitive"
+        ],
+        "hair_patterns": [],
+        "scalp_types": []
+      },
+      "concerns_addressed": [
+        "uneven_tone",
+        "dark_spots",
+        "dehydration"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "3-O-Ethyl Ascorbic Acid",
+        "Glycerin",
+        "Gluconolactone",
+        "Citric Acid",
+        "Sodium Hyaluronate",
+        "Hydroxyethylcellulose",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin"
+      ],
+      "key_highlights": [
+        "3-O-Ethyl Ascorbic Acid",
+        "Gluconolactone",
+        "Sodium Hyaluronate"
+      ],
+      "cautions": [
+        "Uses stable 3-O-Ethyl Ascorbic Acid derivative; pair with daily broad-spectrum sunscreen when targeting uneven tone.",
+        "Indicative MRP for 30 ml size (10 ml variant retails lower)."
+      ],
+      "educational_summary": "A stable Vitamin C derivative serum buffered with Centella water and Sodium Hyaluronate for antioxidant and tone-brightening support.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0410/9608/5665/products/VitaminC10_1200-1-min.png?v=1646543848"
+    },
+    {
+      "id": "dermaco_kojic_2_serum",
+      "domain": "skin",
+      "product_name": "2% Kojic Acid Face Serum",
+      "brand": "The Derma Co",
+      "category": "Targeted Serum / Ampoule",
+      "price_inr": 599,
+      "price_status": "verified",
+      "pack_size": "30 ml",
+      "official_url": "https://thedermaco.com/",
+      "source_url": "https://thedermaco.com/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [
+          "normal",
+          "oily",
+          "dry",
+          "combination"
+        ],
+        "hair_patterns": [],
+        "scalp_types": []
+      },
+      "concerns_addressed": [
+        "dark_spots",
+        "uneven_tone"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Kojic Acid",
+        "Niacinamide",
+        "Propanediol",
+        "Alpha-Arbutin",
+        "Phenoxyethanol",
+        "Sodium Hyaluronate",
+        "Ethylhexylglycerin",
+        "Sodium PCA",
+        "Glycerin",
+        "Panthenol"
+      ],
+      "key_highlights": [
+        "Kojic Acid (2%)",
+        "Alpha Arbutin (1%)",
+        "Niacinamide",
+        "Panthenol"
+      ],
+      "cautions": [
+        "Contains Kojic Acid and Sodium Metabisulfite; sensitive skin should patch test and pair with daytime SPF."
+      ],
+      "educational_summary": "A fragrance-free pigment-targeting serum pairing 2% Kojic Acid with 1% Alpha Arbutin and Niacinamide.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0888/8057/8807/files/2_PDP_b191897e-aa20-4ca0-a147-564ca6af19e0.jpg?v=1796379988"
+    },
+    {
+      "id": "minimalist_b5_10_moisturizer",
+      "domain": "skin",
+      "product_name": "Vitamin B5 10% Oil-Free Moisturizer",
+      "brand": "Minimalist",
+      "category": "Leave-on Moisturiser / Cream",
+      "price_inr": 349,
+      "price_status": "verified",
+      "pack_size": "50 g",
+      "official_url": "https://beminimalist.co/",
+      "source_url": "https://beminimalist.co/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [
+          "oily",
+          "combination",
+          "normal",
+          "sensitive"
+        ],
+        "hair_patterns": [],
+        "scalp_types": []
+      },
+      "concerns_addressed": [
+        "barrier_support",
+        "oiliness",
+        "dehydration",
+        "redness_sensitivity"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Panthenol",
+        "Glycerin",
+        "Isododecane",
+        "Butylene Glycol",
+        "Trehalose",
+        "Betaine",
+        "Zinc PCA",
+        "Carbomer",
+        "Sodium Hyaluronate",
+        "Allantoin",
+        "Phenoxyethanol",
+        "Triethanolamine",
+        "Ethylhexylglycerin"
+      ],
+      "key_highlights": [
+        "Panthenol (10% Vitamin B5)",
+        "Zinc PCA",
+        "Sodium Hyaluronate",
+        "Copper & Magnesium"
+      ],
+      "cautions": [
+        "Fragrance-free oil-free gel-cream; very dry skin types may need an extra occlusive cream over top."
+      ],
+      "educational_summary": "An oil-free, fragrance-free moisturiser powered by 10% Panthenol, Zinc PCA, and Hyaluronic Acid for barrier repair and sebum balance.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0410/9608/5665/products/B5Moisturizer1200-2-min.png?v=1756800645"
+    },
+    {
+      "id": "deconstruct_oil_free_moisturizer",
+      "domain": "skin",
+      "product_name": "Oil-Free Moisturizer (3% NMF Complex + 0.2% Panthenol)",
+      "brand": "Deconstruct",
+      "category": "Leave-on Moisturiser / Cream",
+      "price_inr": 349,
+      "price_status": "indicative",
+      "pack_size": "50 g",
+      "official_url": "https://thedeconstruct.in/",
+      "source_url": "https://thedeconstruct.in/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [
+          "oily",
+          "combination",
+          "sensitive",
+          "normal"
+        ],
+        "hair_patterns": [],
+        "scalp_types": []
+      },
+      "concerns_addressed": [
+        "barrier_support",
+        "oiliness",
+        "dehydration",
+        "redness_sensitivity"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Glycerin",
+        "Sodium PCA",
+        "Sodium Lactate",
+        "Betaine",
+        "Arginine",
+        "Panthenol",
+        "Aloe Barbadensis Leaf Juice",
+        "Acrylates/C10-30 Alkyl Acrylate Crosspolymer",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Triethanolamine"
+      ],
+      "key_highlights": [
+        "3% NMF Amino Acid Complex",
+        "Panthenol (0.2%)",
+        "Sodium PCA",
+        "Glycerin"
+      ],
+      "cautions": [
+        "Fragrance-free, silicone-free lightweight gel-cream; contains soothing Calendula and Aloe extracts.",
+        "Indicative MRP (~₹349–₹498 across retail packs)."
+      ],
+      "educational_summary": "A silicone-free, fragrance-free lightweight gel moisturiser combining Natural Moisturizing Factors (NMF) and Panthenol for oily skin barriers.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0712/5621/1737/files/Oil-Free_Moisturizer_for_Oily_Skin_-_3__NMF_Complex_0.2__Panthenol.webp?v=1782482394"
+    },
+    {
+      "id": "sebamed_clear_face_gel",
+      "domain": "skin",
+      "product_name": "Clear Face Care Gel",
+      "brand": "Sebamed",
+      "category": "Leave-on Moisturiser / Cream",
+      "price_inr": 499,
+      "price_status": "indicative",
+      "pack_size": "50 ml",
+      "official_url": "https://www.sebamed.com/",
+      "source_url": "https://www.sebamed.com/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [
+          "oily",
+          "combination",
+          "sensitive",
+          "normal"
+        ],
+        "hair_patterns": [],
+        "scalp_types": []
+      },
+      "concerns_addressed": [
+        "oiliness",
+        "blemishes",
+        "dehydration",
+        "redness_sensitivity",
+        "barrier_support"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Aloe Barbadensis Leaf Juice",
+        "Propylene Glycol",
+        "Glycerin",
+        "Panthenol",
+        "Sodium Hyaluronate",
+        "Allantoin",
+        "Carbomer",
+        "Phenoxyethanol"
+      ],
+      "key_highlights": [
+        "Aloe Barbadensis Leaf Juice",
+        "Panthenol",
+        "Sodium Hyaluronate",
+        "Allantoin"
+      ],
+      "cautions": [
+        "Oil-free, fragrance-free pH 5.5 water-gel; contains minimal emollient lipids, so best suited for oily or acne-prone skin.",
+        "Indicative INR price (~₹499–₹649 across Indian pharmacies)."
+      ],
+      "educational_summary": "A minimalist, oil-free and fragrance-free pH 5.5 hydrating gel formulated with Aloe, Panthenol, Allantoin, and Hyaluronic Acid."
+    },
+    {
+      "id": "simple_hydrating_light_moisturiser",
+      "domain": "skin",
+      "product_name": "Hydrating Light Moisturiser",
+      "brand": "Simple",
+      "category": "Leave-on Moisturiser / Cream",
+      "price_inr": 499,
+      "price_status": "indicative",
+      "pack_size": "125 ml",
+      "official_url": "https://www.simpleskincare.in/",
+      "source_url": "https://www.simpleskincare.in/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [
+          "normal",
+          "combination",
+          "sensitive",
+          "oily",
+          "dry"
+        ],
+        "hair_patterns": [],
+        "scalp_types": []
+      },
+      "concerns_addressed": [
+        "barrier_support",
+        "dehydration",
+        "redness_sensitivity",
+        "dryness"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Glycerin",
+        "Mineral Oil",
+        "Niacinamide",
+        "Dimethicone",
+        "Acrylates/C10-30 Alkyl Acrylate Crosspolymer",
+        "Stearic Acid",
+        "Panthenol",
+        "Bisabolol",
+        "Allantoin",
+        "Tocopheryl Acetate",
+        "Lactic Acid"
+      ],
+      "key_highlights": [
+        "Niacinamide",
+        "Panthenol",
+        "Bisabolol",
+        "Borage Seed Oil"
+      ],
+      "cautions": [
+        "Fragrance-free lotion; contains light Mineral Oil and Dimethicone, which lock in moisture smoothly without perfume."
+      ],
+      "educational_summary": "A gentle, artificial-perfume-free everyday moisturiser combining Niacinamide, Pro-Vitamin B5, Bisabolol, and Borage Seed Oil.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0560/7017/6931/files/46125_H-8909106088542.jpg?v=1789449574"
+    },
+    {
+      "id": "formularx_barrier_relief_moisturizer",
+      "domain": "skin",
+      "product_name": "Barrier Relief Lightweight Ceramide Moisturizer",
+      "brand": "The FormulaRx",
+      "category": "Leave-on Moisturiser / Cream",
+      "price_inr": 849,
+      "price_status": "verified",
+      "pack_size": "50 g",
+      "official_url": "https://theformularx.com/",
+      "source_url": "https://theformularx.com/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [
+          "oily",
+          "combination",
+          "sensitive",
+          "normal"
+        ],
+        "hair_patterns": [],
+        "scalp_types": []
+      },
+      "concerns_addressed": [
+        "barrier_support",
+        "oiliness",
+        "redness_sensitivity",
+        "dehydration"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Caprylic/Capric Triglyceride",
+        "Glycerin",
+        "Niacinamide",
+        "Propanediol",
+        "Cetearyl Alcohol",
+        "Sodium Hyaluronate",
+        "Panthenol",
+        "Allantoin",
+        "Ceramide NP",
+        "Ceramide AP",
+        "Ceramide EOP",
+        "Phytosphingosine",
+        "Cholesterol",
+        "Xanthan Gum",
+        "Butylene Glycol",
+        "Carbomer",
+        "Tocopherol",
+        "Phenoxyethanol",
+        "Dimethicone",
+        "Disodium EDTA",
+        "Ethylhexylglycerin"
+      ],
+      "key_highlights": [
+        "Ceramide NP, AP & EOP",
+        "Cholesterol",
+        "Niacinamide",
+        "Colloidal Oatmeal"
+      ],
+      "cautions": [
+        "Fragrance-free and oil-free barrier cream; priced above ₹600 MRP."
+      ],
+      "educational_summary": "A lightweight fragrance-free ceramide + cholesterol gel-cream formulated with Niacinamide and Colloidal Oatmeal for oily, barrier-compromised skin."
+    },
+    {
+      "id": "dermaco_oil_free_daily_moisturizer",
+      "domain": "skin",
+      "product_name": "Oil-Free Daily Face Moisturizer",
+      "brand": "The Derma Co",
+      "category": "Leave-on Moisturiser / Cream",
+      "price_inr": 698,
+      "price_status": "verified",
+      "pack_size": "100 g",
+      "official_url": "https://thedermaco.com/",
+      "source_url": "https://thedermaco.com/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [
+          "oily",
+          "combination",
+          "normal"
+        ],
+        "hair_patterns": [],
+        "scalp_types": []
+      },
+      "concerns_addressed": [
+        "barrier_support",
+        "oiliness",
+        "dehydration"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Disodium EDTA",
+        "Acrylates/C10-30 Alkyl Acrylate Crosspolymer",
+        "Glycerin",
+        "Sodium Hyaluronate",
+        "Cetearyl Alcohol",
+        "Cyclopentasiloxane",
+        "Dimethicone",
+        "Phenoxyethanol",
+        "Sodium Benzoate",
+        "Potassium Sorbate",
+        "Ceramide NP",
+        "Caprylic/Capric Triglyceride"
+      ],
+      "key_highlights": [
+        "Ceramide 3 (NP)",
+        "Sodium Hyaluronate",
+        "Glycerin"
+      ],
+      "cautions": [
+        "Fragrance-free non-greasy ceramide lotion; contains light silicones (Dimethicone, Cyclopentasiloxane) and is priced at ₹698 MRP for 100 g."
+      ],
+      "educational_summary": "A fragrance-free, oil-free daily moisturiser combining Ceramide 3 and Hyaluronic Acid to support hydration without heaviness.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0888/8057/8807/files/5__Vitamin_C_Oil-Free_Daily_Face_Moisturizer_for_Skin_Radiance_-_100g.jpg?v=1792388582"
+    },
+    {
+      "id": "minimalist_sepicalm_oat_moisturizer",
+      "domain": "skin",
+      "product_name": "Sepicalm 3% + Oat Moisturizer",
+      "brand": "Minimalist",
+      "category": "Leave-on Moisturiser / Cream",
+      "price_inr": 349,
+      "price_status": "verified",
+      "pack_size": "50 g",
+      "official_url": "https://beminimalist.co/products/sepicalm-3-oat-moisturizer",
+      "source_url": "https://beminimalist.co/products/sepicalm-3-oat-moisturizer",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [
+          "sensitive",
+          "normal",
+          "combination",
+          "oily"
+        ],
+        "hair_patterns": [],
+        "scalp_types": []
+      },
+      "concerns_addressed": [
+        "redness_sensitivity",
+        "dehydration",
+        "barrier_support",
+        "dryness"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Squalane",
+        "Glycerin",
+        "Caprylic/Capric Triglyceride",
+        "Panthenol",
+        "Shea Butter",
+        "Tocopheryl Acetate",
+        "Arginine",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Citric Acid"
+      ],
+      "key_highlights": [
+        "Squalane",
+        "Panthenol",
+        "Oat Kernel Extract",
+        "Shea Butter"
+      ],
+      "cautions": [
+        "Fragrance-free lightweight cream; contains trace Shea Butter, so very oily skin may prefer a tiny amount in humid weather."
+      ],
+      "educational_summary": "A soothing, fragrance-free moisturiser pairing Oat extract and amino-acid Sepicalm complex with Squalane and Panthenol."
+    },
+    {
+      "id": "minimalist_marula_moisturizer",
+      "domain": "skin",
+      "product_name": "Marula Oil 5% Moisturizer",
+      "brand": "Minimalist",
+      "category": "Leave-on Moisturiser / Cream",
+      "price_inr": 299,
+      "price_status": "verified",
+      "pack_size": "50 g",
+      "official_url": "https://beminimalist.co/products/marula-05-moisturizer",
+      "source_url": "https://beminimalist.co/products/marula-05-moisturizer",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [
+          "dry",
+          "normal",
+          "sensitive"
+        ],
+        "hair_patterns": [],
+        "scalp_types": []
+      },
+      "concerns_addressed": [
+        "dryness",
+        "barrier_support",
+        "dehydration"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Glycerin",
+        "Caprylic/Capric Triglyceride",
+        "Cetearyl Alcohol",
+        "Dimethicone",
+        "Sodium Hyaluronate",
+        "Allantoin",
+        "Carbomer",
+        "Cetyl Alcohol",
+        "Phenoxyethanol",
+        "Tocopheryl Acetate",
+        "Petrolatum",
+        "Shea Butter",
+        "Tocopherol"
+      ],
+      "key_highlights": [
+        "Marula Seed Oil",
+        "Shea Butter",
+        "Petrolatum",
+        "Sodium Hyaluronate"
+      ],
+      "cautions": [
+        "Rich occlusive cream containing Petrolatum, Shea Butter, and plant oil; may feel heavy on very oily or blemish-prone skin."
+      ],
+      "educational_summary": "An occlusive, fragrance-free emollient cream designed to seal moisture and comfort dry, flaky skin.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0410/9608/5665/files/Marula_New.png?v=1756803801"
+    },
+    {
+      "id": "reequil_ceramide_moisturiser",
+      "domain": "skin",
+      "product_name": "Ceramide & Hyaluronic Acid Moisturiser",
+      "brand": "Re'equil",
+      "category": "Leave-on Moisturiser / Cream",
+      "price_inr": 395,
+      "price_status": "verified",
+      "pack_size": "100 g",
+      "official_url": "https://www.reequil.com/",
+      "source_url": "https://www.reequil.com/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [
+          "dry",
+          "normal",
+          "sensitive"
+        ],
+        "hair_patterns": [],
+        "scalp_types": []
+      },
+      "concerns_addressed": [
+        "barrier_support",
+        "dryness",
+        "dehydration"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Caprylic/Capric Triglyceride",
+        "Cetearyl Alcohol",
+        "Propanediol",
+        "Squalane",
+        "Dimethicone",
+        "Panthenol",
+        "Tocopheryl Acetate",
+        "Ceramide NP",
+        "Sodium Hyaluronate Crosspolymer",
+        "Jojoba Oil",
+        "Phenoxyethanol",
+        "Allantoin",
+        "Carbomer",
+        "Fragrance"
+      ],
+      "key_highlights": [
+        "Ceramide III (Ceramide NP)",
+        "Squalane",
+        "Panthenol",
+        "Sodium Hyaluronate Crosspolymer"
+      ],
+      "cautions": [
+        "Contains Fragrance (Parfum) and Mango Seed Butter; individuals avoiding fragrance or needing ultra-light gels should review the INCI list."
+      ],
+      "educational_summary": "A rich barrier-supporting cream combining Ceramide III, Squalane, Hyaluronic Acid crosspolymer, and plant butters.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0306/6262/3364/files/ceramide_100g.jpg?v=1794829691"
+    },
+    {
+      "id": "reequil_oil_free_mattifying_moisturiser",
+      "domain": "skin",
+      "product_name": "Oil Free Mattifying Moisturiser",
+      "brand": "Re'equil",
+      "category": "Leave-on Moisturiser / Cream",
+      "price_inr": 395,
+      "price_status": "verified",
+      "pack_size": "50 g",
+      "official_url": "https://www.reequil.com/",
+      "source_url": "https://www.reequil.com/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [
+          "oily",
+          "combination",
+          "normal"
+        ],
+        "hair_patterns": [],
+        "scalp_types": []
+      },
+      "concerns_addressed": [
+        "oiliness",
+        "dehydration",
+        "clogged_pores",
+        "blemishes"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Dimethicone",
+        "Propanediol",
+        "Phenoxyethanol",
+        "Glycerin",
+        "Xanthan Gum",
+        "Sodium Hyaluronate",
+        "Ethylhexylglycerin",
+        "Citric Acid",
+        "Potassium Sorbate",
+        "Fragrance"
+      ],
+      "key_highlights": [
+        "Sodium Hyaluronate",
+        "Glycerin",
+        "Cydonia Oblonga Leaf Extract"
+      ],
+      "cautions": [
+        "Contains Fragrance and Dimethicone; formulated as a lightweight non-greasy gel-lotion rather than a heavy lipid barrier cream."
+      ],
+      "educational_summary": "A lightweight silicone-and-humectant moisturiser intended to hydrate oily and combination skin without heavy oils.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0306/6262/3364/files/Oil_free_mattifying_moisturiser_4632049f-27b7-415d-a783-941c494502c4.webp?v=1788197430"
+    },
+    {
+      "id": "cerave_moisturising_lotion_88ml",
+      "domain": "skin",
+      "product_name": "Moisturising Lotion",
+      "brand": "CeraVe",
+      "category": "Leave-on Moisturiser / Cream",
+      "price_inr": 550,
+      "price_status": "indicative",
+      "pack_size": "88 ml",
+      "official_url": "https://www.cerave.in/",
+      "source_url": "https://www.cerave.in/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [
+          "dry",
+          "normal",
+          "combination",
+          "sensitive"
+        ],
+        "hair_patterns": [],
+        "scalp_types": []
+      },
+      "concerns_addressed": [
+        "barrier_support",
+        "dryness",
+        "dehydration",
+        "redness_sensitivity"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Glycerin",
+        "Caprylic/Capric Triglyceride",
+        "Cetearyl Alcohol",
+        "Cetyl Alcohol",
+        "Ceramide NP",
+        "Ceramide AP",
+        "Ceramide EOP",
+        "Carbomer",
+        "Dimethicone",
+        "Behentrimonium Methosulfate",
+        "Cholesterol",
+        "Phytosphingosine",
+        "Xanthan Gum",
+        "Polysorbate 20",
+        "Methylparaben",
+        "Propylparaben"
+      ],
+      "key_highlights": [
+        "Ceramide NP, AP & EOP",
+        "Cholesterol",
+        "Phytosphingosine",
+        "Glycerin"
+      ],
+      "cautions": [
+        "Contains paraben preservatives (Methylparaben, Propylparaben) in standard formulation; fragrance-free lightweight lotion.",
+        "Indicative INR price for 88 ml travel/starter bottle."
+      ],
+      "educational_summary": "A physiological skin-identical lipid lotion featuring 3 essential ceramides, Cholesterol, Phytosphingosine, and Hyaluronic Acid."
+    },
+    {
+      "id": "minimalist_multivitamin_spf50",
+      "domain": "skin",
+      "product_name": "Multi-Vitamin SPF 50 PA++++ Sunscreen",
+      "brand": "Minimalist",
+      "category": "Sunscreen / UV Filter",
+      "price_inr": 399,
+      "price_status": "verified",
+      "pack_size": "50 g",
+      "official_url": "https://beminimalist.co/products/multi-vitamin-spf-50",
+      "source_url": "https://beminimalist.co/products/multi-vitamin-spf-50",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [
+          "normal",
+          "dry",
+          "combination"
+        ],
+        "hair_patterns": [],
+        "scalp_types": []
+      },
+      "concerns_addressed": [
+        "dehydration",
+        "uneven_tone",
+        "barrier_support"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Octocrylene",
+        "Niacinamide",
+        "Titanium Dioxide",
+        "Caprylic/Capric Triglyceride",
+        "Butylene Glycol",
+        "Panthenol",
+        "Sodium Hyaluronate",
+        "Allantoin",
+        "Tocopheryl Acetate",
+        "Retinol",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin"
+      ],
+      "key_highlights": [
+        "Octocrylene & Avobenzone",
+        "Titanium Dioxide",
+        "Niacinamide",
+        "Panthenol"
+      ],
+      "cautions": [
+        "Contains Retinol alongside UV filters and fragrance-free emollients; those avoiding retinoids during pregnancy or ultra-sensitive routines should verify suitability.",
+        "Sunscreen efficacy depends on finished-product formulation and proper reapplication amount."
+      ],
+      "educational_summary": "A broad-spectrum hybrid UV-filter sunscreen fortified with Niacinamide, Panthenol, and Sodium Hyaluronate.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0410/9608/5665/files/SPF50New.jpg?v=1756795782"
+    },
+    {
+      "id": "reequil_oxybenzone_omc_free_sunscreen",
+      "domain": "skin",
+      "product_name": "Oxybenzone and OMC Free Sunscreen SPF 50",
+      "brand": "Re'equil",
+      "category": "Sunscreen / UV Filter",
+      "price_inr": 395,
+      "price_status": "verified",
+      "pack_size": "50 g",
+      "official_url": "https://www.reequil.com/",
+      "source_url": "https://www.reequil.com/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [
+          "oily",
+          "combination",
+          "normal",
+          "sensitive"
+        ],
+        "hair_patterns": [],
+        "scalp_types": []
+      },
+      "concerns_addressed": [
+        "oiliness",
+        "blemishes",
+        "redness_sensitivity"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Octocrylene",
+        "Glycerin",
+        "Cetyl Alcohol",
+        "Butylene Glycol",
+        "Dimethicone",
+        "Stearyl Alcohol",
+        "Phenoxyethanol",
+        "Decyl Glucoside",
+        "Tocopheryl Acetate",
+        "Xanthan Gum",
+        "Disodium EDTA",
+        "Ethylhexylglycerin"
+      ],
+      "key_highlights": [
+        "Tinosorb S & M Filters",
+        "Octocrylene",
+        "Glycerin",
+        "Tocopheryl Acetate"
+      ],
+      "cautions": [
+        "Formulated specifically without Oxybenzone (Benzophenone-3) or Octinoxate (OMC); check full filter profile if avoiding Octocrylene."
+      ],
+      "educational_summary": "An Oxybenzone-free, OMC-free, and fragrance-free SPF 50 sunscreen cream tailored toward oily and blemish-prone skin.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0306/6262/3364/files/Ultra_matte_2.webp?v=1788196435"
+    },
+    {
+      "id": "dermaco_hyaluronic_sunscreen_gel",
+      "domain": "skin",
+      "product_name": "1% Hyaluronic Sunscreen Aqua Gel SPF 50",
+      "brand": "The Derma Co",
+      "category": "Sunscreen / UV Filter",
+      "price_inr": 499,
+      "price_status": "indicative",
+      "pack_size": "50 g",
+      "official_url": "https://thedermaco.com/",
+      "source_url": "https://thedermaco.com/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [
+          "oily",
+          "combination",
+          "normal",
+          "sensitive"
+        ],
+        "hair_patterns": [],
+        "scalp_types": []
+      },
+      "concerns_addressed": [
+        "dehydration",
+        "oiliness",
+        "uneven_tone"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Sodium Hyaluronate",
+        "Niacinamide",
+        "Ethylhexyl Methoxycinnamate",
+        "Aloe Barbadensis Leaf Juice",
+        "Tocopheryl Acetate",
+        "Glycerin"
+      ],
+      "key_highlights": [
+        "Sodium Hyaluronate (Hyaluronic Acid)",
+        "Niacinamide",
+        "Aloe Barbadensis Leaf Juice"
+      ],
+      "cautions": [
+        "Contains Ethylhexyl Methoxycinnamate (Octinoxate); users preferring OMC-free filters should consider alternative sunscreens.",
+        "Indicative INR MRP for 50 g tube (₹499 standard; often varies by pack/promotion)."
+      ],
+      "educational_summary": "A lightweight fragrance-free gel-cream sunscreen combining UV filters with Hyaluronic Acid, Niacinamide, and Aloe juice.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0888/8057/8807/files/aqua_gel_10gm_fop.jpg?v=1758287121"
+    },
+    {
+      "id": "deconstruct_gel_sunscreen_spf55",
+      "domain": "skin",
+      "product_name": "Gel Sunscreen SPF 55+ PA+++",
+      "brand": "Deconstruct",
+      "category": "Sunscreen / UV Filter",
+      "price_inr": 349,
+      "price_status": "verified",
+      "pack_size": "50 g",
+      "official_url": "https://thedeconstruct.in/",
+      "source_url": "https://thedeconstruct.in/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [
+          "oily",
+          "combination",
+          "normal"
+        ],
+        "hair_patterns": [],
+        "scalp_types": []
+      },
+      "concerns_addressed": [
+        "oiliness",
+        "dehydration"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Glycerin",
+        "Ethylhexyl Methoxycinnamate",
+        "Benzophenone-3",
+        "Butylene Glycol",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin",
+        "Triethanolamine",
+        "Acrylates/C10-30 Alkyl Acrylate Crosspolymer"
+      ],
+      "key_highlights": [
+        "Avobenzone & Octinoxate Filters",
+        "Glycerin",
+        "Phospholipids"
+      ],
+      "cautions": [
+        "Fragrance-free gel sunscreen; contains Benzophenone-3 (Oxybenzone) and Ethylhexyl Methoxycinnamate (Octinoxate) — verify if avoiding older chemical UV filters."
+      ],
+      "educational_summary": "A lightweight, fragrance-free non-greasy gel sunscreen under ₹350 designed for oily and combination skin.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0712/5621/1737/files/Untitled-1GS_50G.webp?v=1780469745"
+    },
+    {
+      "id": "plum_niacinamide_sunscreen_spf50",
+      "domain": "skin",
+      "product_name": "2% Niacinamide & Rice Water SPF 50 Hybrid Sunscreen",
+      "brand": "Plum",
+      "category": "Sunscreen / UV Filter",
+      "price_inr": 399,
+      "price_status": "indicative",
+      "pack_size": "50 g",
+      "official_url": "https://plumgoodness.com/",
+      "source_url": "https://plumgoodness.com/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [
+          "oily",
+          "combination",
+          "normal",
+          "sensitive"
+        ],
+        "hair_patterns": [],
+        "scalp_types": []
+      },
+      "concerns_addressed": [
+        "oiliness",
+        "barrier_support",
+        "uneven_tone",
+        "dehydration"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Ethylhexyl Methoxycinnamate",
+        "Benzophenone-3",
+        "Butylene Glycol",
+        "Propanediol",
+        "Niacinamide",
+        "Glycerin",
+        "Titanium Dioxide",
+        "Benzyl Alcohol",
+        "Stearic Acid",
+        "Caprylyl Glycol",
+        "Sodium Benzoate",
+        "Potassium Sorbate",
+        "Panthenol"
+      ],
+      "key_highlights": [
+        "Niacinamide (2%)",
+        "Rice Water Filtrate",
+        "D-Panthenol",
+        "Titanium Dioxide"
+      ],
+      "cautions": [
+        "Fragrance-free hybrid sunscreen containing Ethylhexyl Methoxycinnamate and Benzophenone-3; review filter preferences if sensitive to chemical UV filters.",
+        "Indicative MRP for 50 g tube (~₹399–₹420)."
+      ],
+      "educational_summary": "A fragrance-free hybrid sunscreen pairing physical Titanium Dioxide and chemical filters with 2% Niacinamide and Panthenol for oily skin.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0390/2985/files/NiaSPF80g_NewPack_Listing-01_c_9900794b-343f-4752-b3f6-2f22bd2aa98d.jpg?v=1792559989"
+    },
+    {
+      "id": "conscious_chemist_sun_drink_unwind",
+      "domain": "skin",
+      "product_name": "Sun Drink Unwind Edition SPF 50 PA++++ Sunscreen",
+      "brand": "Conscious Chemist",
+      "category": "Sunscreen / UV Filter",
+      "price_inr": 599,
+      "price_status": "verified",
+      "pack_size": "50 g",
+      "official_url": "https://consciouschemist.com/",
+      "source_url": "https://consciouschemist.com/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [
+          "oily",
+          "combination",
+          "normal",
+          "sensitive"
+        ],
+        "hair_patterns": [],
+        "scalp_types": []
+      },
+      "concerns_addressed": [
+        "barrier_support",
+        "oiliness",
+        "dehydration"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Titanium Dioxide",
+        "Zinc Oxide",
+        "Ethylhexyl Methoxycinnamate",
+        "Octocrylene",
+        "Butylene Glycol",
+        "Squalane",
+        "Sodium Hyaluronate",
+        "Ceramide NP",
+        "Ceramide AP",
+        "Ceramide EOP",
+        "Cholesterol",
+        "Phytosphingosine",
+        "Tocopheryl Acetate",
+        "Hydroxyethylcellulose",
+        "Potassium Sorbate"
+      ],
+      "key_highlights": [
+        "Ceramide NP, AP & EOP",
+        "Squalane",
+        "Sodium Hyaluronate",
+        "Hybrid UV Filters"
+      ],
+      "cautions": [
+        "Fragrance-free hybrid gel sunscreen; contains Ethylhexyl Methoxycinnamate (Octinoxate) and Octocrylene."
+      ],
+      "educational_summary": "A lightweight fragrance-free hybrid sunscreen combining barrier-supporting Ceramides and Squalane with broad-spectrum UV filters."
+    },
+    {
+      "id": "reequil_ultra_matte_sunscreen",
+      "domain": "skin",
+      "product_name": "Ultra Matte Dry Touch Sunscreen Gel SPF 50",
+      "brand": "Re'equil",
+      "category": "Sunscreen / UV Filter",
+      "price_inr": 645,
+      "price_status": "verified",
+      "pack_size": "50 g",
+      "official_url": "https://www.reequil.com/",
+      "source_url": "https://www.reequil.com/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [
+          "oily",
+          "combination",
+          "normal"
+        ],
+        "hair_patterns": [],
+        "scalp_types": []
+      },
+      "concerns_addressed": [
+        "oiliness",
+        "blemishes"
+      ],
+      "relevant_ingredients": [
+        "Cyclopentasiloxane",
+        "Dimethicone",
+        "Ethylhexyl Methoxycinnamate",
+        "Zinc Oxide",
+        "Titanium Dioxide",
+        "Caprylic/Capric Triglyceride",
+        "Fragrance"
+      ],
+      "key_highlights": [
+        "Zinc Oxide",
+        "Titanium Dioxide",
+        "Tinosorb S",
+        "Silicone Matte Base"
+      ],
+      "cautions": [
+        "Contains Fragrance and silicones (Cyclopentasiloxane, Dimethicone) plus Octinoxate; remove thoroughly with a cleanser at night."
+      ],
+      "educational_summary": "A velvety silicone-gel dry-touch sunscreen formulated to control daytime shine on oily skin.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0306/6262/3364/files/Ultra_matte_6278aa7e-da43-4cf5-8456-daf2aaa6b6e5.webp?v=1788196293"
+    },
+    {
+      "id": "simple_protecting_light_spf15",
+      "domain": "skin",
+      "product_name": "Protecting Light Moisturiser SPF 15",
+      "brand": "Simple",
+      "category": "Sunscreen / UV Filter",
+      "price_inr": 499,
+      "price_status": "verified",
+      "pack_size": "125 ml",
+      "official_url": "https://www.simpleskincare.in/",
+      "source_url": "https://www.simpleskincare.in/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [
+          "sensitive",
+          "normal",
+          "combination",
+          "oily"
+        ],
+        "hair_patterns": [],
+        "scalp_types": []
+      },
+      "concerns_addressed": [
+        "redness_sensitivity",
+        "dehydration"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Glycerin",
+        "Octocrylene",
+        "Dimethicone",
+        "Panthenol",
+        "Tocopheryl Acetate",
+        "Allantoin",
+        "Bisabolol",
+        "Xanthan Gum"
+      ],
+      "key_highlights": [
+        "Panthenol",
+        "Allantoin",
+        "Bisabolol",
+        "UV Filters (SPF 15)"
+      ],
+      "cautions": [
+        "Provides only SPF 15 indoor/light UV protection; for extended outdoor sun exposure, dermatologists generally advise SPF 30+ broad-spectrum products."
+      ],
+      "educational_summary": "A fragrance-free moisturiser with mild SPF 15 filters, Vitamin B5, Bisabolol, and Vitamin E acetate.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0560/7017/6931/files/27275_H.jpg?v=1790245339"
+    },
+    {
+      "id": "reequil_hair_fall_control_shampoo",
+      "domain": "hair",
+      "product_name": "Hair Fall Control Shampoo",
+      "brand": "Re'equil",
+      "category": "Clarifying / Daily Shampoo",
+      "price_inr": 395,
+      "price_status": "verified",
+      "pack_size": "250 ml",
+      "official_url": "https://www.reequil.com/",
+      "source_url": "https://www.reequil.com/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [],
+        "hair_patterns": [
+          "straight",
+          "wavy",
+          "curly",
+          "coily"
+        ],
+        "scalp_types": [
+          "normal",
+          "oily",
+          "dry"
+        ]
+      },
+      "concerns_addressed": [
+        "hair_breakage",
+        "oily_scalp",
+        "dandruff_flaking",
+        "manageability"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Cocamidopropyl Betaine",
+        "Sodium Cocoyl Isethionate",
+        "Decyl Glucoside",
+        "Coco-Glucoside",
+        "Panthenol",
+        "Niacinamide",
+        "Glycerin",
+        "Hydrolyzed Wheat Protein",
+        "Disodium EDTA",
+        "Citric Acid",
+        "Methylchloroisothiazolinone",
+        "Methylisothiazolinone",
+        "Fragrance"
+      ],
+      "key_highlights": [
+        "Sodium Cocoyl Isethionate",
+        "Panthenol",
+        "Niacinamide",
+        "Hydrolyzed Wheat Protein"
+      ],
+      "cautions": [
+        "SLS-free shampoo; however contains isothiazolinone preservatives (MCI/MI) and Fragrance — sensitive scalps should patch test.",
+        "Contains Hydrolyzed Wheat Protein; avoid if gluten-protein sensitivity on scalp is declared."
+      ],
+      "educational_summary": "A mild sulfate-free surfactant shampoo pairing botanical extracts with Niacinamide, Panthenol, and Hydrolyzed Wheat Protein.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0306/6262/3364/files/Hairfall_control_shampoo_9f24a9cd-277b-4639-b63f-56e1ca9b6864.webp?v=1788199034"
+    },
+    {
+      "id": "loreal_hyaluron_moisture_shampoo",
+      "domain": "hair",
+      "product_name": "Hyaluron Moisture 72H Shampoo",
+      "brand": "L'Oreal Paris",
+      "category": "Clarifying / Daily Shampoo",
+      "price_inr": 449,
+      "price_status": "indicative",
+      "pack_size": "340 ml",
+      "official_url": "https://www.lorealparis.co.in/",
+      "source_url": "https://www.lorealparis.co.in/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [],
+        "hair_patterns": [
+          "straight",
+          "wavy"
+        ],
+        "scalp_types": [
+          "normal",
+          "oily"
+        ]
+      },
+      "concerns_addressed": [
+        "dryness",
+        "oily_scalp",
+        "frizz",
+        "roughness"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Sodium Laureth Sulfate",
+        "Cocamidopropyl Betaine",
+        "Sodium Hyaluronate",
+        "Dimethicone",
+        "Salicylic Acid",
+        "Citric Acid",
+        "Sodium Benzoate",
+        "Phenoxyethanol",
+        "Fragrance"
+      ],
+      "key_highlights": [
+        "Sodium Hyaluronate",
+        "Dimethicone",
+        "Salicylic Acid",
+        "Sodium Laureth Sulfate"
+      ],
+      "cautions": [
+        "Contains Sodium Laureth Sulfate (SLES), Dimethicone, and Fragrance; curly/coily or sulfate-avoidant users may prefer milder cleansers.",
+        "Indicative MRP for 340 ml bottle (~₹399–₹499 across packs)."
+      ],
+      "educational_summary": "A cleansing SLES + Dimethicone shampoo formulated with Sodium Hyaluronate to cleanse scalp sebum while smoothing lengths."
+    },
+    {
+      "id": "minimalist_maleic_bond_shampoo",
+      "domain": "hair",
+      "product_name": "Maleic Bond Repair Complex 3.5% Hair Shampoo",
+      "brand": "Minimalist",
+      "category": "Clarifying / Daily Shampoo",
+      "price_inr": 499,
+      "price_status": "verified",
+      "pack_size": "250 ml",
+      "official_url": "https://beminimalist.co/",
+      "source_url": "https://beminimalist.co/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [],
+        "hair_patterns": [
+          "straight",
+          "wavy",
+          "curly",
+          "coily"
+        ],
+        "scalp_types": [
+          "normal",
+          "dry",
+          "oily",
+          "sensitive"
+        ]
+      },
+      "concerns_addressed": [
+        "damaged_hair",
+        "hair_breakage",
+        "frizz",
+        "scalp_sensitivity"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Sodium Cocoyl Isethionate",
+        "Sodium Lauroyl Sarcosinate",
+        "Cocamidopropyl Betaine",
+        "Polyquaternium-7",
+        "Propylene Glycol",
+        "Glycerin",
+        "Amodimethicone",
+        "Maleic Acid",
+        "Decyl Glucoside",
+        "Panthenol",
+        "Phenoxyethanol",
+        "Polyquaternium-10",
+        "Tocopheryl Acetate",
+        "Ceramide AP",
+        "Ethylhexylglycerin"
+      ],
+      "key_highlights": [
+        "Maleic Acid (3.5%)",
+        "Amino Acids",
+        "Ceramide AP",
+        "Panthenol"
+      ],
+      "cautions": [
+        "Fragrance-free and sulfate-free shampoo; contains Amodimethicone and Polyquaternium-10 for slip, so exclude if strictly avoiding all silicones."
+      ],
+      "educational_summary": "A fragrance-free, sulfate-free bond-care shampoo formulated with Maleic Acid, Amino Acids, Ceramide AP, and Panthenol.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0410/9608/5665/files/ShampooNew.png?v=1721632054"
+    },
+    {
+      "id": "minimalist_hydrating_factors_shampoo",
+      "domain": "hair",
+      "product_name": "Hydrating Factors 7.3% Hair Shampoo",
+      "brand": "Minimalist",
+      "category": "Clarifying / Daily Shampoo",
+      "price_inr": 499,
+      "price_status": "verified",
+      "pack_size": "250 ml",
+      "official_url": "https://beminimalist.co/",
+      "source_url": "https://beminimalist.co/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [],
+        "hair_patterns": [
+          "straight",
+          "wavy",
+          "curly",
+          "coily"
+        ],
+        "scalp_types": [
+          "normal",
+          "dry",
+          "sensitive"
+        ]
+      },
+      "concerns_addressed": [
+        "dryness",
+        "frizz",
+        "roughness",
+        "scalp_sensitivity"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Cocamidopropyl Betaine",
+        "Sodium Lauroyl Sarcosinate",
+        "Glycerin",
+        "Polyquaternium-7",
+        "Sodium Cocoyl Isethionate",
+        "Tocopheryl Acetate",
+        "Betaine",
+        "Sodium Hyaluronate",
+        "Salicylic Acid",
+        "Citric Acid",
+        "Carbomer",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin"
+      ],
+      "key_highlights": [
+        "Sodium Hyaluronate",
+        "Betaine",
+        "Glycerin",
+        "Tamarind Fruit Extract"
+      ],
+      "cautions": [
+        "Fragrance-free, sulfate-free gentle cleanser; includes minor conditioning copolymer (Divinyldimethicone/Dimethicone Copolymer)."
+      ],
+      "educational_summary": "A fragrance-free, sulfate-free moisturising shampoo built around Sodium Hyaluronate, Betaine, and Glycerin.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0410/9608/5665/files/Artboard_1_copy_13_1.jpg?v=1776762556"
+    },
+    {
+      "id": "minimalist_antidandruff_shampoo",
+      "domain": "hair",
+      "product_name": "Anti-Dandruff 3.5% Shampoo",
+      "brand": "Minimalist",
+      "category": "Clarifying / Daily Shampoo",
+      "price_inr": 420,
+      "price_status": "indicative",
+      "pack_size": "200 ml",
+      "official_url": "https://beminimalist.co/",
+      "source_url": "https://beminimalist.co/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [],
+        "hair_patterns": [
+          "straight",
+          "wavy",
+          "curly",
+          "coily"
+        ],
+        "scalp_types": [
+          "oily",
+          "normal",
+          "sensitive"
+        ]
+      },
+      "concerns_addressed": [
+        "dandruff_flaking",
+        "oily_scalp"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Salicylic Acid",
+        "Glycerin"
+      ],
+      "key_highlights": [
+        "Piroctone Olamine",
+        "Climbazole",
+        "Salicylic Acid",
+        "Glycerin"
+      ],
+      "cautions": [
+        "Fragrance-free scalp shampoo containing Salicylic Acid; frequent daily use on dry lengths should be paired with a conditioner.",
+        "Indicative INR range (~₹396–₹440)."
+      ],
+      "educational_summary": "A fragrance-free targeted anti-dandruff cleanser combining Piroctone Olamine, Climbazole, and Salicylic Acid.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0410/9608/5665/files/Website_4.jpg?v=1739867877"
+    },
+    {
+      "id": "sebamed_everyday_shampoo_unscented",
+      "domain": "hair",
+      "product_name": "Everyday Shampoo (Without Perfume)",
+      "brand": "Sebamed",
+      "category": "Clarifying / Daily Shampoo",
+      "price_inr": 669,
+      "price_status": "indicative",
+      "pack_size": "200 ml",
+      "official_url": "https://www.sebamed.com/",
+      "source_url": "https://www.sebamed.com/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [],
+        "hair_patterns": [
+          "straight",
+          "wavy",
+          "curly",
+          "coily"
+        ],
+        "scalp_types": [
+          "sensitive",
+          "normal",
+          "dry",
+          "oily"
+        ]
+      },
+      "concerns_addressed": [
+        "scalp_sensitivity",
+        "dryness"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Decyl Glucoside",
+        "Propylene Glycol",
+        "Citric Acid",
+        "Phenoxyethanol",
+        "Sodium Benzoate"
+      ],
+      "key_highlights": [
+        "Decyl Glucoside",
+        "pH 5.5 Formulation",
+        "Fragrance-Free"
+      ],
+      "cautions": [
+        "Specifically verify the 'Without Perfume' variant when purchasing; the standard Sebamed Everyday Shampoo contains Parfum.",
+        "Indicative INR pricing (~₹659–₹680)."
+      ],
+      "educational_summary": "A pH 5.5 fragrance-free daily cleanser using mild non-ionic Decyl Glucoside for sensitive scalps."
+    },
+    {
+      "id": "dove_hair_fall_rescue_shampoo",
+      "domain": "hair",
+      "product_name": "Hair Fall Rescue Shampoo",
+      "brand": "Dove",
+      "category": "Clarifying / Daily Shampoo",
+      "price_inr": 359,
+      "price_status": "indicative",
+      "pack_size": "340 ml",
+      "official_url": "https://www.dove-india.com/",
+      "source_url": "https://www.dove-india.com/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [],
+        "hair_patterns": [
+          "straight",
+          "wavy"
+        ],
+        "scalp_types": [
+          "normal",
+          "oily"
+        ]
+      },
+      "concerns_addressed": [
+        "hair_breakage",
+        "frizz",
+        "manageability"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Sodium Laureth Sulfate",
+        "Dimethiconol",
+        "Cocamidopropyl Betaine",
+        "Glycerin",
+        "Fragrance",
+        "Sodium Benzoate",
+        "Citric Acid",
+        "Carbomer",
+        "Guar Hydroxypropyltrimonium Chloride"
+      ],
+      "key_highlights": [
+        "Guar Hydroxypropyltrimonium Chloride",
+        "Dimethiconol",
+        "Sunflower Seed Oil",
+        "Glycerin"
+      ],
+      "cautions": [
+        "Contains Sodium Laureth Sulfate (SLES), Dimethiconol, and Fragrance; best suited to straight/wavy patterns tolerating SLES and silicones.",
+        "Indicative MRP for 340 ml (~₹340–₹375)."
+      ],
+      "educational_summary": "An everyday conditioning shampoo combining SLES cleansing with Dimethiconol and Guar Hydroxypropyltrimonium Chloride to reduce combing friction.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0633/3903/6887/files/12996_H-8901030996184.jpg?v=1722504711"
+    },
+    {
+      "id": "reequil_babassu_conditioner",
+      "domain": "hair",
+      "product_name": "Babassu Anti-Frizz & Smoothening Hair Conditioner",
+      "brand": "Re'equil",
+      "category": "Rinse-off Conditioner",
+      "price_inr": 295,
+      "price_status": "verified",
+      "pack_size": "125 g",
+      "official_url": "https://www.reequil.com/",
+      "source_url": "https://www.reequil.com/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [],
+        "hair_patterns": [
+          "straight",
+          "wavy",
+          "curly",
+          "coily"
+        ],
+        "scalp_types": [
+          "normal",
+          "dry"
+        ]
+      },
+      "concerns_addressed": [
+        "frizz",
+        "dryness",
+        "manageability",
+        "conditioning",
+        "roughness"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Stearyl Alcohol",
+        "Behenyl Alcohol",
+        "Brassicamidopropyl Dimethylamine",
+        "Cetyl Alcohol",
+        "Astrocaryum Murumuru Seed Butter",
+        "Orbignya Speciosa Kernel Oil",
+        "Phenoxyethanol",
+        "Tocopherol",
+        "Disodium EDTA",
+        "Ethylhexylglycerin",
+        "Fragrance"
+      ],
+      "key_highlights": [
+        "Babassu Kernel Oil",
+        "Murumuru Seed Butter",
+        "Brassicamidopropyl Dimethylamine",
+        "Stearyl Alcohol"
+      ],
+      "cautions": [
+        "Silicone-free and paraben-free cationic conditioning cream; contains Fragrance."
+      ],
+      "educational_summary": "A silicone-free anti-frizz conditioner relying on cationic Brassicamidopropyl Dimethylamine, Babassu Oil, and Murumuru Butter for slip and smoothing.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0306/6262/3364/files/Anti_frizz_conditioner_787e3dde-9e3b-4934-a6f4-71c77dd6154f.webp?v=1788198099"
+    },
+    {
+      "id": "reequil_murumuru_conditioner",
+      "domain": "hair",
+      "product_name": "Murumuru Damage Repair Hair Conditioner",
+      "brand": "Re'equil",
+      "category": "Rinse-off Conditioner",
+      "price_inr": 295,
+      "price_status": "verified",
+      "pack_size": "125 g",
+      "official_url": "https://www.reequil.com/",
+      "source_url": "https://www.reequil.com/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [],
+        "hair_patterns": [
+          "wavy",
+          "curly",
+          "coily"
+        ],
+        "scalp_types": [
+          "normal",
+          "dry"
+        ]
+      },
+      "concerns_addressed": [
+        "damaged_hair",
+        "hair_breakage",
+        "frizz",
+        "dryness",
+        "conditioning",
+        "manageability"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Stearyl Alcohol",
+        "Behenyl Alcohol",
+        "Cetyl Alcohol",
+        "Brassicamidopropyl Dimethylamine",
+        "Orbignya Speciosa Kernel Oil",
+        "Astrocaryum Murumuru Seed Butter",
+        "Hydrolyzed Pea Protein",
+        "Phenoxyethanol",
+        "Disodium EDTA",
+        "Potassium Sorbate",
+        "Tocopherol",
+        "Ethylhexylglycerin",
+        "Citric Acid",
+        "Sodium Benzoate",
+        "Fragrance"
+      ],
+      "key_highlights": [
+        "Murumuru Seed Butter",
+        "Hydrolyzed Pea Protein",
+        "Babassu Oil",
+        "Saccharide Isomerate"
+      ],
+      "cautions": [
+        "Rich lipid + protein conditioner containing Fragrance; fine straight hair should apply sparingly to mid-lengths and ends."
+      ],
+      "educational_summary": "A protein-and-butter conditioner combining Murumuru Butter and Hydrolyzed Pea Protein for dry, curly, or heat-stressed hair fibers.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0306/6262/3364/files/Damage_repair_conditioner_2470af2c-e423-46b3-9e69-c2bc7a9d87b4.webp?v=1785522298"
+    },
+    {
+      "id": "loreal_hyaluron_moisture_conditioner",
+      "domain": "hair",
+      "product_name": "Hyaluron Moisture 72H Moisture Sealing Conditioner",
+      "brand": "L'Oreal Paris",
+      "category": "Rinse-off Conditioner",
+      "price_inr": 345,
+      "price_status": "indicative",
+      "pack_size": "180 ml",
+      "official_url": "https://www.lorealparis.co.in/",
+      "source_url": "https://www.lorealparis.co.in/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [],
+        "hair_patterns": [
+          "straight",
+          "wavy",
+          "curly"
+        ],
+        "scalp_types": [
+          "normal",
+          "dry",
+          "oily"
+        ]
+      },
+      "concerns_addressed": [
+        "frizz",
+        "conditioning",
+        "manageability",
+        "dryness",
+        "roughness"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Cetearyl Alcohol",
+        "Dimethicone",
+        "Glycerin",
+        "Behentrimonium Chloride",
+        "Sodium Hyaluronate",
+        "Lactic Acid",
+        "Amodimethicone",
+        "Cetrimonium Chloride",
+        "Phenoxyethanol",
+        "Fragrance"
+      ],
+      "key_highlights": [
+        "Behentrimonium Chloride",
+        "Amodimethicone",
+        "Sodium Hyaluronate",
+        "Cetearyl Alcohol"
+      ],
+      "cautions": [
+        "Contains silicones (Dimethicone, Amodimethicone), Isopropyl Alcohol, and Fragrance; not suited for strictly silicone-free routines.",
+        "Indicative MRP for 180 ml pack."
+      ],
+      "educational_summary": "A high-slip cationic and silicone-conditioning formula utilizing Behentrimonium Chloride and Amodimethicone for rapid detangling."
+    },
+    {
+      "id": "plum_coconut_milk_conditioner",
+      "domain": "hair",
+      "product_name": "Coconut Milk & Peptides Strength & Shine Conditioner",
+      "brand": "Plum",
+      "category": "Rinse-off Conditioner",
+      "price_inr": 395,
+      "price_status": "indicative",
+      "pack_size": "175 g",
+      "official_url": "https://plumgoodness.com/",
+      "source_url": "https://plumgoodness.com/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [],
+        "hair_patterns": [
+          "straight",
+          "wavy",
+          "curly"
+        ],
+        "scalp_types": [
+          "normal",
+          "dry"
+        ]
+      },
+      "concerns_addressed": [
+        "frizz",
+        "dryness",
+        "hair_breakage",
+        "conditioning",
+        "manageability"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Cetearyl Alcohol",
+        "Behentrimonium Chloride",
+        "Coconut Milk Extract",
+        "Peptides"
+      ],
+      "key_highlights": [
+        "Coconut Milk",
+        "Peptides",
+        "Behentrimonium Chloride",
+        "Cetearyl Alcohol"
+      ],
+      "cautions": [
+        "Contains Paraffinum Liquidum (mineral oil) and Fragrance; confirm label if seeking strictly oil-lightweight formulas.",
+        "Indicative MRP (~₹375–₹395)."
+      ],
+      "educational_summary": "A detangling Behentrimonium Chloride conditioner enriched with Coconut Milk and Peptides for shine and frizz reduction.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0390/2985/files/Listing_1st_Tile_Coconut_Conditioner_175ml_1001x1001_px.webp?v=1776772064"
+    },
+    {
+      "id": "dove_hair_fall_rescue_conditioner",
+      "domain": "hair",
+      "product_name": "Hair Fall Rescue Conditioner",
+      "brand": "Dove",
+      "category": "Rinse-off Conditioner",
+      "price_inr": 210,
+      "price_status": "verified",
+      "pack_size": "175 ml",
+      "official_url": "https://www.dove-india.com/",
+      "source_url": "https://www.dove-india.com/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [],
+        "hair_patterns": [
+          "straight",
+          "wavy"
+        ],
+        "scalp_types": [
+          "normal",
+          "oily",
+          "dry"
+        ]
+      },
+      "concerns_addressed": [
+        "hair_breakage",
+        "manageability",
+        "frizz",
+        "conditioning"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Cetearyl Alcohol",
+        "Dimethicone",
+        "Amodimethicone",
+        "Cetrimonium Chloride",
+        "Behentrimonium Chloride",
+        "Dipropylene Glycol",
+        "Glycerin",
+        "Fragrance",
+        "Lactic Acid",
+        "Sodium Benzoate",
+        "Disodium EDTA"
+      ],
+      "key_highlights": [
+        "Behentrimonium Chloride",
+        "Amodimethicone",
+        "Cetrimonium Chloride",
+        "Glycerin"
+      ],
+      "cautions": [
+        "Contains silicones (Dimethicone, Amodimethicone) and Fragrance; apply away from oily scalps onto mid-lengths and ends."
+      ],
+      "educational_summary": "An affordable cationic + amodimethicone detangling conditioner designed to lower combing friction and mechanical breakage."
+    },
+    {
+      "id": "sebamed_repair_conditioner",
+      "domain": "hair",
+      "product_name": "Repair Conditioner (pH 5.5)",
+      "brand": "Sebamed",
+      "category": "Rinse-off Conditioner",
+      "price_inr": 775,
+      "price_status": "indicative",
+      "pack_size": "200 ml",
+      "official_url": "https://www.sebamed.com/",
+      "source_url": "https://www.sebamed.com/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [],
+        "hair_patterns": [
+          "straight",
+          "wavy",
+          "curly"
+        ],
+        "scalp_types": [
+          "dry",
+          "normal",
+          "sensitive"
+        ]
+      },
+      "concerns_addressed": [
+        "damaged_hair",
+        "dryness",
+        "frizz",
+        "conditioning"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Propylene Glycol",
+        "Cetearyl Alcohol",
+        "Panthenol",
+        "Argania Spinosa Kernel Oil",
+        "Hydrolyzed Silk",
+        "Hydrolyzed Wheat Protein",
+        "Caprylic/Capric Triglyceride",
+        "Citric Acid",
+        "Cetyl Alcohol",
+        "Cetrimonium Chloride",
+        "Fragrance",
+        "Phenoxyethanol",
+        "Sodium Benzoate"
+      ],
+      "key_highlights": [
+        "Panthenol",
+        "Argan Oil",
+        "Hydrolyzed Silk & Wheat Protein",
+        "Cetrimonium Chloride"
+      ],
+      "cautions": [
+        "Contains Parfum/Fragrance and Hydrolyzed Wheat Protein; priced above ₹600 MRP (~₹750–₹799)."
+      ],
+      "educational_summary": "A pH 5.5 silicone-free conditioner pairing Argan Oil, Panthenol, and Hydrolyzed Proteins for dull or heat-stressed hair."
+    },
+    {
+      "id": "minimalist_maleic_bond_hair_mask",
+      "domain": "hair",
+      "product_name": "Maleic Bond Repair Complex 5% Hair Mask",
+      "brand": "Minimalist",
+      "category": "Deep Conditioning Hair Mask",
+      "price_inr": 699,
+      "price_status": "verified",
+      "pack_size": "200 g",
+      "official_url": "https://beminimalist.co/",
+      "source_url": "https://beminimalist.co/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [],
+        "hair_patterns": [
+          "straight",
+          "wavy",
+          "curly",
+          "coily"
+        ],
+        "scalp_types": [
+          "normal",
+          "dry",
+          "sensitive"
+        ]
+      },
+      "concerns_addressed": [
+        "damaged_hair",
+        "hair_breakage",
+        "frizz",
+        "conditioning",
+        "manageability",
+        "dryness"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Cetearyl Alcohol",
+        "Maleic Acid",
+        "Glycerin",
+        "Behentrimonium Chloride",
+        "Amodimethicone",
+        "Dimethicone",
+        "Panthenol",
+        "Coconut Oil",
+        "Olive Oil",
+        "Cetyl Alcohol",
+        "Cyclopentasiloxane",
+        "Sodium PCA",
+        "Cetyl Esters",
+        "Citric Acid",
+        "Hydrolyzed Wheat Protein",
+        "Tocopheryl Acetate",
+        "Ceramide NP",
+        "Phenoxyethanol",
+        "Ethylhexylglycerin"
+      ],
+      "key_highlights": [
+        "Maleic Acid (5%)",
+        "Behentrimonium Chloride",
+        "Ceramide NP",
+        "Hydrolyzed Wheat Protein"
+      ],
+      "cautions": [
+        "Fragrance-free deep conditioning mask; contains silicones (Amodimethicone, Dimethicone, Cyclopentasiloxane) and Hydrolyzed Wheat Protein, and MRP is ₹699."
+      ],
+      "educational_summary": "A fragrance-free, intensive rinse-off bond mask combining Maleic Acid, Ceramide NP, Amino Acids, and cationic conditioning agents.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0410/9608/5665/files/MaskNew.jpg?v=1721379190"
+    },
+    {
+      "id": "plum_olive_macadamia_hair_mask",
+      "domain": "hair",
+      "product_name": "Olive & Macadamia Mega Moisturizing Hair Mask",
+      "brand": "Plum",
+      "category": "Deep Conditioning Hair Mask",
+      "price_inr": 675,
+      "price_status": "verified",
+      "pack_size": "250 g",
+      "official_url": "https://plumgoodness.com/",
+      "source_url": "https://plumgoodness.com/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [],
+        "hair_patterns": [
+          "wavy",
+          "curly",
+          "coily"
+        ],
+        "scalp_types": [
+          "normal",
+          "dry"
+        ]
+      },
+      "concerns_addressed": [
+        "dryness",
+        "damaged_hair",
+        "frizz",
+        "conditioning"
+      ],
+      "relevant_ingredients": [
+        "Water",
+        "Behentrimonium Chloride",
+        "Cetearyl Alcohol",
+        "Glycerin",
+        "Shea Butter",
+        "Hydrolyzed Keratin",
+        "Panthenol",
+        "Fragrance"
+      ],
+      "key_highlights": [
+        "Olive & Macadamia Oils",
+        "Shea Butter",
+        "Plant Keratin",
+        "Behentrimonium Chloride"
+      ],
+      "cautions": [
+        "Silicone-free, sulfate-free hair mask; contains Fragrance and may feel heavy on fine straight hair (MRP ₹675)."
+      ],
+      "educational_summary": "A silicone-free emollient hair mask rich in Olive oil, Macadamia oil, Shea Butter, and Hydrolyzed Keratin for dry, textured curls."
+    },
+    {
+      "id": "minimalist_maleic_bond_repair_serum",
+      "domain": "hair",
+      "product_name": "Maleic Bond Repair Complex 5% Hair Serum",
+      "brand": "Minimalist",
+      "category": "Hair Oil / Smoothing Serum",
+      "price_inr": 499,
+      "price_status": "verified",
+      "pack_size": "50 ml",
+      "official_url": "https://beminimalist.co/",
+      "source_url": "https://beminimalist.co/",
+      "last_verified_date": "2026-12-06",
+      "compatibility": {
+        "skin_types": [],
+        "hair_patterns": [
+          "straight",
+          "wavy",
+          "curly",
+          "coily"
+        ],
+        "scalp_types": [
+          "normal",
+          "dry",
+          "oily",
+          "sensitive"
+        ]
+      },
+      "concerns_addressed": [
+        "damaged_hair",
+        "hair_breakage",
+        "frizz",
+        "roughness",
+        "dryness"
+      ],
+      "relevant_ingredients": [
+        "Caprylic/Capric Triglyceride",
+        "Coconut Oil",
+        "Maleic Acid",
+        "Argania Spinosa Kernel Oil",
+        "Squalane",
+        "Tocopherol",
+        "Fragrance",
+        "BHT"
+      ],
+      "key_highlights": [
+        "Maleic Acid (5%)",
+        "Argania Spinosa Kernel Oil",
+        "Squalane",
+        "Amino Acids & Transglutaminase"
+      ],
+      "cautions": [
+        "Designed as a pre-wash bond treatment serum (leave on ~1 hour before shampooing, not a leave-in); contains Coconut Oil, Argan Oil, and Fragrance."
+      ],
+      "educational_summary": "A concentrated oil-based pre-wash hair treatment combining 5% Maleic Acid, Amino Acids, Squalane, and Argan Oil for damaged strands.",
+      "image_url": "https://cdn.shopify.com/s/files/1/0410/9608/5665/files/MaleSerumNew.jpg?v=1756806726"
+    }
+  ]
+}
